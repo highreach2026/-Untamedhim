@@ -1,0 +1,1 @@
+import{K as s,S as a}from"./scene-DtprL-uC.js";import{Q as r}from"./index-DAIz-c9D.js";const n=e=>/\.(ktx2|pixelvault)([?#]|$)/i.test(e),p=(e,o)=>r(i(e),o);let t=null;function i(e){return t||(t=new s().setTranscoderPath(a.basisPath),t.detectSupport(e)),t}function u(){t?.dispose(),t=null}export{u as d,i as g,n as i,p as l};

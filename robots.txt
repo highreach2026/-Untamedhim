@@ -1,0 +1,8 @@
+# UNTAMED HIM - robots.txt
+User-agent: *
+Disallow: /3d/draco/
+Disallow: /3d/basis/
+Disallow: /sound/
+Allow: /
+
+Sitemap: /sitemap.xml
