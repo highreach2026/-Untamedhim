@@ -1,0 +1,623 @@
+/* ==========================================================================
+   UNTAMED HIM — Universal Responsive Media Queries
+   Covers: Ultrawide (>=1441px), Laptop (1025px-1280px), Tablet (769px-1024px),
+           Mobile (<=768px), Small Phone (<=480px), Extra-Small (<=360px),
+           and Mobile Landscape / Short Viewports (max-height: 500px).
+   Desktop (>1280px) layout is preserved intact.
+   ========================================================================== */
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Use dynamic viewport height across mobile browsers */
+html body #boot,
+html body .preloader-container[data-v-82e41aae],
+html body .reveal-overlay[data-v-ddb8cde6],
+html body .img-layer[data-v-c681d5cd],
+html body .info-layer[data-v-93821d2e],
+html body .buynow-overlay[data-v-7cce6d3e],
+html body .contact-overlay[data-v-01609542],
+html body .ar-overlay[data-v-a1fe2068],
+html body .ar-page[data-v-f48f321b] {
+  height: 100dvh;
+  min-height: 100dvh;
+}
+
+/* ==========================================================================
+   1. SMALL LAPTOP / COMPACT DESKTOP (1025px - 1280px)
+   ========================================================================== */
+@media screen and (min-width: 1025px) and (max-width: 1280px) {
+  html body .navbar[data-v-55728787] {
+    padding: 1.25rem 1.25rem;
+  }
+
+  html body .navbar[data-v-55728787] .lg\:gap-50 {
+    gap: 4.5rem;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 1.75rem;
+    max-width: 24vw;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .left[data-v-b6d3a2bc],
+  html body .hud-layer[data-v-b6d3a2bc] .right[data-v-b6d3a2bc] {
+    width: 16vw;
+  }
+}
+
+/* ==========================================================================
+   2. TABLET — iPad / Android Tablets (769px - 1024px)
+   ========================================================================== */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  /* Navbar: prevent logo overlapping left/right links */
+  html body .navbar[data-v-55728787] {
+    padding: calc(1.1rem + env(safe-area-inset-top)) 1.25rem 1rem;
+  }
+
+  html body .navbar[data-v-55728787] .flex {
+    gap: 1.5rem;
+  }
+
+  html body .navbar[data-v-55728787] .nav-link[data-v-55728787] {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 1.45rem;
+    max-width: 24vw;
+  }
+
+  /* Home HUD */
+  html body .model-overlay[data-v-d9f42d14] .pos-tc[data-v-d9f42d14],
+  html body .model-overlay[data-v-d192843a] .pos-tc[data-v-d192843a] {
+    top: 12%;
+    font-size: 8px;
+  }
+
+  html body .home-container[data-v-4c1e1136] .center-text-bg[data-v-4c1e1136] {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+  }
+
+  /* Footer */
+  html body .footer[data-v-6d88700b] {
+    padding: 1.1rem 1.25rem calc(1.1rem + env(safe-area-inset-bottom));
+  }
+
+  html body .footer[data-v-6d88700b] .agency-text[data-v-6d88700b] {
+    font-size: 10px;
+    max-width: 280px;
+  }
+
+  /* Shop HUD */
+  html body .hud-layer[data-v-b6d3a2bc] {
+    font-size: 12px;
+    padding: 1.25rem 1.25rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .close[data-v-b6d3a2bc] {
+    top: clamp(72px, 10vh, 110px);
+    left: 1.25rem;
+    padding: 6px 8px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .item[data-v-b6d3a2bc] {
+    margin-top: clamp(92px, 13vh, 140px);
+    max-width: 100%;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .left[data-v-b6d3a2bc],
+  html body .hud-layer[data-v-b6d3a2bc] .right[data-v-b6d3a2bc] {
+    width: 28vw;
+    gap: 1.5rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .barcode-wrapper[data-v-b6d3a2bc] {
+    bottom: 26vh;
+  }
+
+  /* Overlays: Info, Contact, Buy Now */
+  html body .info-layer[data-v-93821d2e] .scroll-content[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .scroll-content[data-v-7cce6d3e] {
+    height: auto;
+    min-height: 100%;
+    padding: 5.5rem 2rem 3rem;
+  }
+
+  html body .info-layer[data-v-93821d2e] .info-content-container[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .info-content-container[data-v-7cce6d3e] {
+    height: auto;
+  }
+
+  html body .info-layer[data-v-93821d2e] .info-header[data-v-93821d2e],
+  html body .info-layer[data-v-93821d2e] .info-body[data-v-93821d2e],
+  html body .info-layer[data-v-93821d2e] .size-guide[data-v-93821d2e] {
+    width: 72%;
+    max-width: 640px;
+  }
+
+  html body .buynow-overlay[data-v-7cce6d3e] p[data-v-7cce6d3e] {
+    width: 72%;
+    max-width: 640px;
+  }
+
+  html body .info-layer[data-v-93821d2e] .close-btn[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .close-btn[data-v-7cce6d3e],
+  html body .contact-overlay[data-v-01609542] .close-btn[data-v-01609542],
+  html body .img-layer[data-v-c681d5cd] .close-btn[data-v-c681d5cd] {
+    top: calc(1.5rem + env(safe-area-inset-top));
+    left: 2rem;
+    padding: 8px 10px;
+  }
+
+  html body .img-layer[data-v-c681d5cd] .layout-btn[data-v-c681d5cd] {
+    top: calc(1.5rem + env(safe-area-inset-top));
+    right: 2rem;
+    padding: 8px 10px;
+  }
+
+  /* Playground */
+  html body .explore-view[data-v-1a58ad77] .grid-toggle-btn[data-v-1a58ad77] {
+    top: 82px;
+    right: 24px;
+    padding: 8px 10px;
+  }
+
+  /* AR Viewer */
+  html body .ar-overlay[data-v-a1fe2068] .ar-close[data-v-a1fe2068],
+  html body .ar-overlay[data-v-a1fe2068] .ar-title[data-v-a1fe2068] {
+    top: calc(1.5rem + env(safe-area-inset-top));
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-close[data-v-a1fe2068] {
+    left: 2rem;
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-title[data-v-a1fe2068] {
+    right: 2rem;
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-button[data-v-a1fe2068] {
+    bottom: calc(2.5rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* ==========================================================================
+   3. MOBILE PHONES & SMALL TABLETS (<=768px)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  /* Boot & Preloader */
+  html body #boot img {
+    height: 24px !important;
+    max-width: 70vw !important;
+  }
+
+  html body .preloader-container[data-v-82e41aae] .vault-text[data-v-82e41aae] {
+    font-size: 12px;
+    letter-spacing: 0.14rem;
+    padding: 0 1rem;
+  }
+
+  /* Navbar: clean 2-row stack (Logo centered on top, nav links cleanly below) */
+  html body .navbar[data-v-55728787] {
+    padding: calc(0.75rem + env(safe-area-inset-top)) 0.9rem 0.5rem;
+  }
+
+  html body .navbar[data-v-55728787] > div[data-v-55728787] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    row-gap: 0.55rem;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle[data-v-55728787] {
+    position: static;
+    transform: none;
+    translate: none;
+    order: -1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 0;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 20px;
+    width: auto;
+    max-width: 58vw;
+  }
+
+  html body .navbar[data-v-55728787] .flex {
+    gap: 0.95rem;
+  }
+
+  html body .navbar[data-v-55728787] .nav-link[data-v-55728787] {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* Home HUD & Center BG text */
+  html body .model-overlay[data-v-d9f42d14] .pos-tc[data-v-d9f42d14] {
+    top: calc(86px + env(safe-area-inset-top));
+    font-size: 7.5px;
+    max-width: 92vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  html body .home-container[data-v-4c1e1136] .main-content[data-v-4c1e1136] {
+    padding: 0 0.75rem;
+  }
+
+  html body .home-container[data-v-4c1e1136] .center-text-bg[data-v-4c1e1136] {
+    font-size: clamp(1.85rem, 11vw, 3.75rem);
+    max-width: 94vw;
+  }
+
+  html body .home-container[data-v-4c1e1136] .return-container[data-v-4c1e1136] {
+    top: 72%;
+  }
+
+  html body .home-container[data-v-4c1e1136] .return-btn[data-v-4c1e1136] {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    padding: 10px 16px;
+    white-space: nowrap;
+  }
+
+  /* Footer */
+  html body .footer[data-v-6d88700b] {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 1rem calc(0.85rem + env(safe-area-inset-bottom));
+    gap: 0.5rem;
+  }
+
+  html body .footer[data-v-6d88700b] .footer-center[data-v-6d88700b] {
+    display: none;
+  }
+
+  html body .footer[data-v-6d88700b] .footer-left[data-v-6d88700b],
+  html body .footer[data-v-6d88700b] .footer-right[data-v-6d88700b] {
+    flex: 0 1 auto;
+  }
+
+  html body .footer[data-v-6d88700b] .copyright[data-v-6d88700b],
+  html body .footer[data-v-6d88700b] .contact-btn[data-v-6d88700b] {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+
+  /* Shop HUD */
+  html body .hud-layer[data-v-b6d3a2bc] {
+    font-size: 11px;
+    padding: 0.75rem 0.9rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .close[data-v-b6d3a2bc] {
+    top: calc(82px + env(safe-area-inset-top));
+    left: 0.9rem;
+    padding: 6px 4px;
+    z-index: 20;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .item[data-v-b6d3a2bc] {
+    align-items: flex-start;
+    margin-top: calc(112px + env(safe-area-inset-top));
+    max-width: 100%;
+    gap: 0.75rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .left[data-v-b6d3a2bc],
+  html body .hud-layer[data-v-b6d3a2bc] .right[data-v-b6d3a2bc] {
+    width: 44vw;
+    gap: 1.05rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .size-cont[data-v-b6d3a2bc] {
+    gap: 0.35rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .size-item[data-v-b6d3a2bc] {
+    padding: 4px 3px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .barcode-wrapper[data-v-b6d3a2bc] {
+    bottom: calc(24vh + env(safe-area-inset-bottom));
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .perview[data-v-b6d3a2bc] {
+    bottom: calc(56px + env(safe-area-inset-bottom));
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .perview-strip[data-v-b6d3a2bc] {
+    height: clamp(68px, 18vw, 110px);
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .perview-canvas[data-v-b6d3a2bc] {
+    height: clamp(96px, 26vw, 150px);
+    top: -14px;
+  }
+
+  html body .archive-view[data-v-733cc167] .center-text-bg[data-v-733cc167] {
+    font-size: clamp(2rem, 12vw, 4rem);
+  }
+
+  /* Scrollable Overlays: Info, Buy Now, Contact, Image Gallery */
+  html body .info-layer[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e],
+  html body .contact-overlay[data-v-01609542] {
+    font-size: 11.5px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body .contact-overlay[data-v-01609542] {
+    align-items: flex-start;
+    padding: calc(4.25rem + env(safe-area-inset-top)) 1.25rem calc(2.5rem + env(safe-area-inset-bottom));
+  }
+
+  html body .info-layer[data-v-93821d2e] .scroll-content[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .scroll-content[data-v-7cce6d3e] {
+    height: auto;
+    min-height: 100%;
+    align-items: flex-start;
+    padding: calc(4.25rem + env(safe-area-inset-top)) 1.25rem calc(2.5rem + env(safe-area-inset-bottom));
+  }
+
+  html body .info-layer[data-v-93821d2e] .info-content-container[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .info-content-container[data-v-7cce6d3e] {
+    height: auto;
+    justify-content: flex-start;
+  }
+
+  html body .info-layer[data-v-93821d2e] .info-header[data-v-93821d2e],
+  html body .info-layer[data-v-93821d2e] .info-body[data-v-93821d2e],
+  html body .info-layer[data-v-93821d2e] .size-guide[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] p[data-v-7cce6d3e] {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  html body .info-layer[data-v-93821d2e] .size-guide[data-v-93821d2e] {
+    overflow-x: auto;
+  }
+
+  html body .info-layer[data-v-93821d2e] .size-table[data-v-93821d2e] td[data-v-93821d2e] {
+    padding: 0.45rem 0.2rem;
+    font-size: 10.5px;
+  }
+
+  html body .info-layer[data-v-93821d2e] .close-btn[data-v-93821d2e],
+  html body .buynow-overlay[data-v-7cce6d3e] .close-btn[data-v-7cce6d3e],
+  html body .contact-overlay[data-v-01609542] .close-btn[data-v-01609542],
+  html body .img-layer[data-v-c681d5cd] .close-btn[data-v-c681d5cd] {
+    position: fixed;
+    top: calc(1.1rem + env(safe-area-inset-top));
+    left: 1.25rem;
+    font-size: 11px;
+    padding: 6px 8px;
+    z-index: 100001;
+  }
+
+  html body .img-layer[data-v-c681d5cd] .layout-btn[data-v-c681d5cd] {
+    position: fixed;
+    top: calc(1.1rem + env(safe-area-inset-top));
+    right: 1.25rem;
+    font-size: 11px;
+    padding: 6px 8px;
+    z-index: 100001;
+  }
+
+  /* Playground */
+  html body .explore-view[data-v-1a58ad77] .grid-toggle-btn[data-v-1a58ad77] {
+    top: calc(86px + env(safe-area-inset-top));
+    right: 0.9rem;
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
+  html body .explore-view[data-v-1a58ad77] .slide-title[data-v-1a58ad77] {
+    font-size: clamp(0.75rem, 3.2vw, 0.95rem);
+    max-width: 90vw;
+    text-align: center;
+  }
+
+  /* AR Viewer & AR 404 Page */
+  html body .ar-overlay[data-v-a1fe2068] {
+    font-size: 11.5px;
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-close[data-v-a1fe2068],
+  html body .ar-overlay[data-v-a1fe2068] .ar-title[data-v-a1fe2068] {
+    top: calc(1.25rem + env(safe-area-inset-top));
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-close[data-v-a1fe2068] {
+    left: 1.25rem;
+    padding: 6px 8px;
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-title[data-v-a1fe2068] {
+    right: 1.25rem;
+    max-width: 55vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  html body .ar-overlay[data-v-a1fe2068] .ar-button[data-v-a1fe2068] {
+    bottom: calc(2rem + env(safe-area-inset-bottom));
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(0, 0, 0, 0.65);
+  }
+
+  html body .ar-page[data-v-f48f321b] .ar-not-found[data-v-f48f321b] {
+    padding: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   4. SMALL MOBILE PHONES (<=480px)
+   ========================================================================== */
+@media screen and (max-width: 480px) {
+  html body .navbar[data-v-55728787] {
+    padding: calc(0.6rem + env(safe-area-inset-top)) 0.65rem 0.45rem;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 18px;
+    max-width: 54vw;
+  }
+
+  html body .navbar[data-v-55728787] .flex {
+    gap: 0.6rem;
+  }
+
+  html body .navbar[data-v-55728787] .nav-link[data-v-55728787] {
+    font-size: 9.5px;
+    letter-spacing: 0.05em;
+  }
+
+  html body .model-overlay[data-v-d9f42d14] .pos-tc[data-v-d9f42d14] {
+    top: calc(78px + env(safe-area-inset-top));
+    font-size: 7px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] {
+    font-size: 10px;
+    padding: 0.6rem 0.65rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .close[data-v-b6d3a2bc] {
+    top: calc(74px + env(safe-area-inset-top));
+    left: 0.65rem;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .item[data-v-b6d3a2bc] {
+    margin-top: calc(102px + env(safe-area-inset-top));
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .left[data-v-b6d3a2bc],
+  html body .hud-layer[data-v-b6d3a2bc] .right[data-v-b6d3a2bc] {
+    width: 45vw;
+    gap: 0.85rem;
+  }
+
+  html body .footer[data-v-6d88700b] {
+    padding: 0.7rem 0.75rem calc(0.7rem + env(safe-area-inset-bottom));
+  }
+
+  html body .footer[data-v-6d88700b] .copyright[data-v-6d88700b],
+  html body .footer[data-v-6d88700b] .contact-btn[data-v-6d88700b] {
+    font-size: 9.5px;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* ==========================================================================
+   5. EXTRA-SMALL PHONES (<=360px — iPhone SE / compact Android)
+   ========================================================================== */
+@media screen and (max-width: 360px) {
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 16px;
+  }
+
+  html body .navbar[data-v-55728787] .flex {
+    gap: 0.45rem;
+  }
+
+  html body .navbar[data-v-55728787] .nav-link[data-v-55728787] {
+    font-size: 8.5px;
+    letter-spacing: 0.03em;
+  }
+
+  html body .info-layer[data-v-93821d2e] .size-table[data-v-93821d2e] td[data-v-93821d2e] {
+    font-size: 9px;
+    padding: 0.35rem 0.12rem;
+  }
+}
+
+/* ==========================================================================
+   6. MOBILE LANDSCAPE / SHORT VIEWPORTS (max-height: 500px)
+   ========================================================================== */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  /* Keep single-row compact navbar in landscape so vertical space isn't wasted */
+  html body .navbar[data-v-55728787] {
+    padding: 0.5rem 1rem;
+  }
+
+  html body .navbar[data-v-55728787] > div[data-v-55728787] {
+    flex-wrap: nowrap;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle[data-v-55728787] {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    order: 0;
+    width: auto;
+  }
+
+  html body .navbar[data-v-55728787] .video-toggle img {
+    height: 16px;
+    max-width: 24vw;
+  }
+
+  html body .navbar[data-v-55728787] .nav-link[data-v-55728787] {
+    font-size: 9.5px;
+    min-height: 28px;
+  }
+
+  html body .model-overlay[data-v-d9f42d14] .pos-tc[data-v-d9f42d14],
+  html body .model-overlay[data-v-d192843a] .pos-tc[data-v-d192843a] {
+    display: none;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .close[data-v-b6d3a2bc] {
+    top: 48px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .item[data-v-b6d3a2bc] {
+    margin-top: 66px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .barcode-wrapper[data-v-b6d3a2bc] {
+    bottom: 18vh;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .perview[data-v-b6d3a2bc] {
+    bottom: 36px;
+  }
+
+  html body .hud-layer[data-v-b6d3a2bc] .perview-strip[data-v-b6d3a2bc] {
+    height: 54px;
+  }
+
+  html body .footer[data-v-6d88700b] {
+    padding: 0.45rem 1rem;
+  }
+
+  html body .explore-view[data-v-1a58ad77] .grid-toggle-btn[data-v-1a58ad77] {
+    top: 52px;
+    right: 1rem;
+  }
+}
