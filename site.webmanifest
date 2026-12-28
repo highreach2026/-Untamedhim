@@ -2,24 +2,24 @@
   "name": "UNTAMED HIM",
   "short_name": "UNTAMED HIM",
   "description": "Explore 3D jackets in your browser and try them on in AR.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/-Untamedhim/",
+  "scope": "/-Untamedhim/",
   "display": "browser",
   "background_color": "#000000",
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/logo/icon-192.png",
+      "src": "/-Untamedhim/logo/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/logo/icon-512.png",
+      "src": "/-Untamedhim/logo/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "/logo/icon-512.png",
+      "src": "/-Untamedhim/logo/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
