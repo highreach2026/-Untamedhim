@@ -1,4 +1,4 @@
-name: Deploy High Reach Website
+name: Deploy UNTAMED HIM Website
 
 on:
   push:
@@ -27,7 +27,7 @@ jobs:
 
       - name: Verify Core Pages Exist
         run: |
-          for file in index.html career.html contact.html 404.html vercel.json; do
+          for file in index.html 404.html shop/index.html playground/index.html ar/001/index.html ar/002/index.html; do
             if [ ! -f "$file" ]; then
               echo "Error: Required file $file is missing!"
               exit 1
